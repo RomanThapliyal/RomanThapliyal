@@ -101,7 +101,8 @@ A 2D landing game made in Unity, built by following a tutorial and extending it 
 <h3 align="center">🐍 Snake</h3>
 
 <a href="https://github.com/RomanThapliyal/Snake">
-<img src="https://raw.githubusercontent.com/RomanThapliyal/Snake/main/screenshots/gameplay.gif" width="100%" alt="C++ SFML Snake game demo"/>
+<img src="https://raw.githubusercontent.com/RomanThapliyal/Snake/main/screenshots/gameplay.gif"
+     width="100%" height="150" alt="C++ SFML Snake game demo"/>
 </a>
 
 My first C++ 2D game built with SFML. A project that helped me get comfortable with game loops, input, and collision logic.
