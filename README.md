@@ -72,14 +72,7 @@ An interactive implementation of Conway's cellular automaton, where simple rules
 
 </td>
 </tr>
-<tr>
 <td width="50%" valign="top">
-
-<h3 align="center">🚀 Lunar Lander</h3>
-
-<a href="https://github.com/user-attachments/assets/5fe70b6d-fce2-4af0-ac7e-da6179015b1a">
-<div align="center">
-
 <br/>
 <h3 align="center">🚀 Lunar Lander</h3>
 
