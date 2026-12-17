@@ -63,6 +63,12 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RomanThapliyal&layout=compact&langs_count=6&hide=shaderlab,hlsl&hide_border=true&bg_color=0d1117&title_color=ff9e3d&text_color=ff9e3d" width="49%" alt="Most used languages">
 </p>
 
+
 <img src="https://readme-activity-graph.vercel.app/graph?username=RomanThapliyal&bg_color=0d1117&color=ff9e3d&title_color=ff9e3d&line=ff9e3d&point=ffffff&area=true&area_color=ff9e3d&hide_border=true" width="100%" alt="Contribution activity graph">
 <img src="https://raw.githubusercontent.com/RomanThapliyal/RomanThapliyal/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
 *I learn with tutorials, docs and AI, then rebuild things until I understand them.*
+
+<br><br>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=RomanThapliyal&label=PROFILE+VIEWS&color=44cc11&style=flat" alt="Profile views">
+</p>
