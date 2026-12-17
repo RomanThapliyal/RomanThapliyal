@@ -4,7 +4,7 @@
 
 <img src="assets/about.svg" width="100%" alt="Second-year B.Tech CSE (AI and ML) student at Galgotias University. Building a voxel engine in raylib, learning neural networks, and working on DSA and debugging.">
 
-## 🚀 Featured projects
+## 🚀 Featured projects (Clickable)
 
 <p align="center">
 <a href="https://github.com/RomanThapliyal/Chess"><img src="assets/chess.gif" width="49%" alt="Chess: C++ and SFML, minimax AI with alpha-beta pruning"></a>
