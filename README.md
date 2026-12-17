@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Hey, I'm Roman 👋
 
@@ -72,15 +72,14 @@ An interactive implementation of Conway's cellular automaton, where simple rules
 
 </td>
 </tr>
+<tr>
 <td width="50%" valign="top">
-<br/>
+
 <h3 align="center">🚀 Lunar Lander</h3>
 
-<div align="center">
-
-https://github.com/user-attachments/assets/5fe70b6d-fce2-4af0-ac7e-da6179015b1a
-
-</div>
+<a href="https://github.com/RomanThapliyal/LunarLander">
+<img src="https://raw.githubusercontent.com/RomanThapliyal/LunarLander/main/Assets/gameplay.gif" width="100%" alt="Lunar Lander gameplay demo"/>
+</a>
 
 A 2D landing game made in Unity, built by following a tutorial and extending it with my own additions.
 
@@ -91,9 +90,7 @@ A 2D landing game made in Unity, built by following a tutorial and extending it 
 
 `C#` · `Unity`
 
-<p align="center">
-<a href="https://github.com/RomanThapliyal/LunarLander">View repository →</a>
-</p>
+<p align="center"><a href="https://github.com/RomanThapliyal/LunarLander">View repository →</a></p>
 
 </td>
 <td width="50%" valign="top">
